@@ -40,7 +40,7 @@ JSON也同样如此。如果预先知道JSON结构的情况下，使用JSON进�
 除了上述之外，JSON和XML还有另外一个很大的区别在于有效数据率。JSON作为数据包格式传输的时候具有更高的效率，这是因为JSON不像XML那样需要有严格的闭合标签，这就让有效数据量与总数据包比大大提升，从而减少同等数据流量的情况下，网络的传输压力。<br/>
 
 # 介绍json序列化
-> 公司使用的是c#做后台所以需要注意using
+> 公司使用的是c#做后台所以需要注意using，参考某[博客](http://www.jb51.net/article/39942.htm)
 
 ##### serialize<br/>
 将string转化为jsonList或者jsonArray类型
@@ -58,27 +58,161 @@ string json = new JavaScriptSerializer().Serialize(product);
 
 ```
 using System.Web.Script.Serialization;
-            List<LeftLists> LeftLs = new JavaScriptSerializer().Deserialize<List<LeftLists>>(json);    //将json数据转化为对象类型并赋值给list
-            string ParentName = LeftLists.ParentName;
-            List<dataList> dataList = LeftLists.data;
-            int ID = dataList[0].ID;
-            string Name = dataList[0].Name;
-            string Type = dataList[0].Type;
-            string Url = dataList[0].Url;
-public struct LeftLists
+protected void Page_Load(object sender, EventArgs e)
+        {
+            Personnel personnel = new Personnel();
+            personnel.Id = 1;
+            personnel.Name = "小白";
+            JavascriptSerializer jsonSerializer = new JavascriptSerializer();
+            //执行序列化
+            string r1 = jsonSerializer.Serialize(personnel);
+
+            //执行反序列化
+            Personnel _Personnel = jsonSerializer.Deserialize<Personnel>(r1);
+         }
+
+public class Personnel
+    {
+        public int Id { get; set; }
+        public string Name { get; set; }
+    }
+```
+##### 小技巧<br/>
+可以使用IgnoreDataMember:指定该成员不是数据协定的一部分且没有进行序列化，DataMember:定义序列化属性参数，使用DataMember属性标记字段必须使用DataContract标记类 否则DataMember标记不起作用。
+```
+[DataContract]
+        public class People
+        {
+            [DataMember(Name = "id")]
+            public int Id { get; set; }
+            [IgnoreDataMember]
+            public string Name { get; set; }
+        }
+
+
+```
+输出结果: {"id":1}
+
+##### 完整案例<br/>
+```
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Web;
+using System.Web.UI;
+using System.Web.UI.WebControls;
+using System.Xml;//读取xml这个一定要using
+using System.Text;
+using XXX.Model;
+using System.Web.Script.Serialization;//序列化json这个一定要using
+namespace GREI.Suite
 {
-    public string ParentName { get; set; }  //属性的名字，必须与json格式字符串中的"key"值一样。
-    public List<dataList> data { get; set; }//数组处理
+    public partial class Main : System.Web.UI.Page
+    {
+        //public string LeftList;
+        protected void Page_Load(object sender, EventArgs e)
+        {
+            if (!IsPostBack)
+            {
+                LoadLeftList();
+            }
+        }
+
+        public void LoadLeftList()
+        {
+            String LeftList =LoadListXml();
+            List<LeftLists> LeftLs = new JavaScriptSerializer().Deserialize<List<LeftLists>>(LeftList);    //将json数据转化为对象类型并赋值给list
+
+            String modules ="<div class=\"panel-group wrap\" id=\"accordion\" role=\"tablist\" aria-multiselectable=\"true\">\n";
+
+            for (int n = 0; n < LeftLs.Count; n++)
+            {
+                modules += "<div class='panel' id='panel-"+n+"'>\n";
+                modules += "	<div class=\"panel-heading\" role=\"tab\"  id='heading-"+n+"'>\n";
+                modules += "		<h4 class=\"panel-title\"><a role=\"button\" data-toggle=\"collapse\" data-parent=\"#accordion\" href='#panel-in-" + n + "' aria-expanded=\"true\" aria-controls='panel-in-" + n + "'>" + LeftLs[n].ParentName + "</a></h4>\n";
+                modules += "	</div>\n";
+                modules += "	<div id='panel-in-" + n + "' class=\"panel-collapse collapse\" role=\"tabpanel\" aria-labelledby='panel-in-" + n + "'>\n";
+                modules += "		<div class=\"panel-body\">\n";
+                modules += "            <div class ='list-group' id='panel-list-"+n+"'>\n";
+                for (int m = 0; m < LeftLs[n].data.Count; m++)
+                {
+                    modules += "	        <a onclick='open_xml_win('Rlist'," + LeftLs[n].data[m].Url + ")' class ='list-group-item'>" + LeftLs[n].data[m].Name + "</a>\n";
+                }
+                modules += "            </div>\n";
+                modules += "		</div>\n";
+                modules += "	</div>\n";
+                modules += "</div>\n";
+            }
+            modules += "</div>\n";
+            leftTree.InnerHtml = modules;
+        }
+
+        public string LoadListXml()
+        {
+            XmlDocument XmlDoc = new XmlDocument();
+            string paths = "XXX/XXX.xml";
+            paths = Server.MapPath(paths);
+            StringBuilder sb = new StringBuilder();
+            try
+            {
+                XmlDoc.Load(paths);
+
+                XmlNode xnroot = XmlDoc.SelectSingleNode("WorkFlow");
+
+
+                sb.Append("[");
+                int index = 0;
+                foreach (XmlNode xnType in xnroot.ChildNodes)
+                {
+                    if (xnType.NodeType == XmlNodeType.Comment)
+                    {
+                        continue;
+                    }
+
+
+                    if (index > 0)
+                    {
+                        sb.Append(",");
+                    }
+
+
+                    XmlAttribute attribute = xnType.Attributes["Name"];
+                    string parentname =attribute.Value;
+
+                    string strJson = CommonHelper.GetActByProcessName(parentname, paths);
+
+                    string res = "{\"ParentName\":\""+parentname+"\",\"data\":"+strJson+"}";
+                    sb.Append(res);
+                    index++;
+                }
+                sb.Append("]");
+
+                return sb.ToString();
+            }
+            catch (Exception err)
+            {
+                throw;
+            }
+
+        }
+
+
+        public struct LeftLists
+        {
+            public string ParentName { get; set; }  //属性的名字，必须与json格式字符串中的"key"值一样。
+            public List<dataList> data { get; set; }//数组处理
+        }
+
+        public struct dataList
+        {
+            public int ID { get; set; }
+            public string Name { get; set; }
+            public string Type { get; set; }
+            public string Url { get; set; }
+        };
+
+    }
 }
-
-public struct dataList
-{
-    public int ID { get; set; }
-    public string Name { get; set; }
-    public string Type { get; set; }
-    public string Url { get; set; }
-};
-
 ```
 
 # 今天遇见的主要问题
@@ -158,5 +292,7 @@ string json = JsonConvert.SerializeObject(product);
 Serialize JSON
 
 ```
-# 结论
-结果使用了结果发现不用另外下载dll，直接使用System.Web.Script.Serialization就好，还有就是在构造对应的public struct上，我也花费了很多时间，之前不知道怎么用，怎么对应，花费了大量时间，后期逐步了解了，才发现其实很好用，希望我之后能够将现有项目中json转化解析的部分功能进行进一步的优化。
+> #####  4 结论
+结果使用了结果发现不用另外下载dll，直接使用System.Web.Script.Serialization就好，还有就是在构造对应的public struct上，我也花费了很多时间，之前不知道怎么用，需要注意的是在json数组对象中多层嵌套数组，在反序列对应的struct上怎样多层对应定义，然后在反序列化之后怎么对应，那一部分是用对象的方法`LeftLs[n].ParentName`进行取值，哪一块是通过数组下标的方式`LeftLs[n].data[m].Name`进行取值，还有反序列化之后的list应该怎样正确声明，正确`List<LeftLists> LeftLs = new JavaScriptSerializer().Deserialize<List<LeftLists>>(LeftList);  `,错误`LeftLists LeftLists =  new JavaScriptSerializer().Deserialize<LeftLists>(LeftList); `,花费了大量时间，后期逐步了解了，才发现其实很好用，希望我之后能够将现有项目中json转化解析的部分功能进行进一步的优化。不过后期如果有时间有应该把[.net with json](http://www.newtonsoft.com/json)好好学习一下，还有之前以为return的json可以通过length控制，后期才发现使用了很多firstchild比较麻烦，还是序列化方便一些，直接通过下表或者取对象值的方式就可以了。
+
+技术栈 `javascript` `json` `c#` `xml`

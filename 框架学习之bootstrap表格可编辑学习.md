@@ -124,3 +124,16 @@ _注意需要按照实际项目图片安放地址，修改table Editable css中c
 ```
 $("#table").bootstrapTable("resetView");
 ```
+## 5 后续改进
+> 之前在使用了Editable之后，我这边项目提出新需求这边需要现在新增需求是，当修改的input失去焦点的时候，当前值依旧会触发保存事件，现有的是没有选中编辑框中的对钩，是不会触发保存事件的，之前同事以为是bootstrap的Editable，所以参考那个的api，查看相关属性Option其中有shown和hidden事件是我们需要监控的，但是一直断点没能成功进入，我当时看着也觉得不可思议，后来在自己的工位上看api的时候，才发现同事看的api有问题，应该是看x-editable的api，应该修改的是`savenochange`和`onblur`，两者都是String属性，默认的是`false`和`submit`，
+
+### 默认情况
+```
+onblur (since 1.1.1) string	'cancel'
+savenochange (since 1.2.0 ) boolean	false
+```
+### 修改之后
+```
+onblur：submit
+savenochange:true
+```

@@ -2,13 +2,12 @@ Welcome to the studyNode wiki!
 
 This is a recording for watermelon studying
 
-[toc]
 - #### 一 前端知识学习<br/>
 
   - 1  [前端知识学习之attr和prop](https://github.com/mowatermelon/studyNode/wiki/前端知识学习之attr和prop)<br/>
   - 2  [前端知识之json序列化](https://github.com/mowatermelon/studyNode/wiki/前端知识之json序列化)<br/>
   - 3  [前端知识之页面缓存](https://github.com/mowatermelon/studyNode/wiki/前端知识之页面缓存)<br/>
-
+  - 4  [前端知识之vue学习](https://github.com/mowatermelon/studyNode/wiki/前端知识之vue学习)<br/>
 - #### 二 前端思考学习<br/>
     - 1  [前端思考之字体图标与图片](https://github.com/mowatermelon/studyNode/wiki/前端思考之字体图标与图片)<br/>
 

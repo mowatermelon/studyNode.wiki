@@ -115,3 +115,46 @@ function onkeydown(event) {
 
 }    
 ```
+
+  ___  
+
+5 后续更新
+
+我最初在需要禁用的主页面框架中添加的是如下代码
+```javascript
+//版本一
+$("document,iframe").bind("keydown", function (e) {
+    <%
+    Response.Buffer=true;
+    Response.CacheControl="no-cache";    //'禁止代理服务器缓存本页面
+    Response.Expires=-1000;                        //'让页面立即过期(这儿最好设置一个绝对值较大的负数)
+    %>
+    checkBack();
+});
+//版本二
+window.onload =function (){
+  document.getElementsByTagName("body")[0].onkeydown = checkBack;
+}
+//版本三
+window.onload =function (){
+  document.getElementsByTagName("body")[0].onkeydown = function(){
+      checkBack();
+  }
+}
+//版本四
+$(function(){
+  //禁止后退键 作用于Firefox、Opera
+  document.getElementsByTagName("body")[0].onkeypress = checkBack;
+  //禁止后退键  作用于IE、Chrome
+  document.getElementsByTagName("body")[0].onkeydown = checkBack;  
+})
+//控制流程相关核心代码
+url = url + "?XXXX=" + XXXX +'&new=' + Math.random();
+$("#XXX").attr("src", url);
+//控制流程代码方式切换尝试
+//XXX.location.repalce(url + '?new=' + Math.random());
+//alert(XXX.Src);
+//XXX.location.repalce=url + '?new=' + Math.random();
+//XXX.location.href=url + '?new=' + Math.random();
+```
+然后在谷歌中页面大部分都好了，流程中的iframe也不会乱跳,但是在ie中就是不听话咯，所以我想了一个比较笨的方法，每个页面都添加了`checkBack()`,结果在ie9中点击iframe空白处还是会触发`iframe`回退,这边我尝试修改页面跳转方式，这边还是有些问题，不过在我本机的ie11中点击流程的`iframe`空白处,暂时没有触发回退事件，这边希望之后找到更好的解决办法，再来更新一波。

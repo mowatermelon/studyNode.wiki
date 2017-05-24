@@ -29,6 +29,9 @@ This is a recording for watermelon studying
   - 4  [js学习之获取当前的屏幕相关高度](https://github.com/mowatermelon/studyNode/wiki/js学习之获取当前的屏幕相关高度)<br/>
   - 5  [js学习之jq基础](https://github.com/mowatermelon/studyNode/wiki/js学习之jq基础)<br/>
   - 6  [js学习之禁用常用按键事件](https://github.com/mowatermelon/studyNode/wiki/js学习之禁用常用按键事件)<br/>
+  - 7  [js学习之jq基础clone学习](https://github.com/mowatermelon/studyNode/wiki/js学习之jq基础clone学习)<br/>
+
+
 - #### 六 知识储备学习<br/>
   - 1  [阶段总结之201704](https://github.com/mowatermelon/studyNode/wiki/阶段总结之201704)<br/>
   - 2  [前端知识之项目管理](https://github.com/mowatermelon/studyNode/wiki/前端知识之项目管理)<br/>

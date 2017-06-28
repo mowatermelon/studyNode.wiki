@@ -16,7 +16,8 @@ This is a recording for watermelon studying
   - 1  [框架学习之bootstrap表格可编辑学习](https://github.com/mowatermelon/studyNode/wiki/框架学习之bootstrap表格可编辑学习)<br/>
   - 2  [框架学习之bootstrapinput不换行](https://github.com/mowatermelon/studyNode/wiki/框架学习之bootstrapinput不换行)<br/>
   - 3  [框架学习之bootstrap链接导航affix](https://github.com/mowatermelon/studyNode/wiki/框架学习之bootstrap链接导航affix)<br/>
-
+  - 4  [框架学习之kindeditor编辑器学习](https://github.com/mowatermelon/studyNode/wiki/框架学习之kindeditor编辑器学习)<br/>
+  - 5  [框架学习之html2canvas学习](https://github.com/mowatermelon/studyNode/wiki/框架学习之html2canvas学习)<br/>
 - #### 四 样式知识学习<br/>
   - 1  [样式表小白之路](https://github.com/mowatermelon/studyNode/wiki/样式表小白之路)<br/>
   - 2  [样式之横竖屏判断](https://github.com/mowatermelon/studyNode/wiki/样式之横竖屏判断)<br/>

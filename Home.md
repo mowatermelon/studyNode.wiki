@@ -8,6 +8,7 @@ This is a recording for watermelon studying
   - 2  [前端知识之json序列化](https://github.com/mowatermelon/studyNode/wiki/前端知识之json序列化)<br/>
   - 3  [前端知识之页面缓存](https://github.com/mowatermelon/studyNode/wiki/前端知识之页面缓存)<br/>
   - 4  [前端知识之vue学习](https://github.com/mowatermelon/studyNode/wiki/前端知识之vue学习)<br/>
+  - 5  [前端知识之html5本地存储学习](https://github.com/mowatermelon/studyNode/wiki/html5本地存储学习)<br/>
 - #### 二 前端思考学习<br/>
     - 1  [前端思考之字体图标与图片](https://github.com/mowatermelon/studyNode/wiki/前端思考之字体图标与图片)<br/>
     - 2  [前端思考之字体图标与ps](https://github.com/mowatermelon/studyNode/wiki/前端思考之字体图标与ps)<br/>    
@@ -16,7 +17,6 @@ This is a recording for watermelon studying
   - 1  [框架学习之bootstrap表格可编辑学习](https://github.com/mowatermelon/studyNode/wiki/框架学习之bootstrap表格可编辑学习)<br/>
   - 2  [框架学习之bootstrapinput不换行](https://github.com/mowatermelon/studyNode/wiki/框架学习之bootstrapinput不换行)<br/>
   - 3  [框架学习之bootstrap链接导航affix](https://github.com/mowatermelon/studyNode/wiki/框架学习之bootstrap链接导航affix)<br/>
-  - 4  [框架学习之kindeditor编辑器学习](https://github.com/mowatermelon/studyNode/wiki/框架学习之kindeditor编辑器学习)<br/>
   - 5  [框架学习之html2canvas学习](https://github.com/mowatermelon/studyNode/wiki/框架学习之html2canvas学习)<br/>
 - #### 四 样式知识学习<br/>
   - 1  [样式表小白之路](https://github.com/mowatermelon/studyNode/wiki/样式表小白之路)<br/>

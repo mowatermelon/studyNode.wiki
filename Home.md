@@ -9,6 +9,7 @@ This is a recording for watermelon studying
   - 3  [前端知识之页面缓存](https://github.com/mowatermelon/studyNode/wiki/前端知识之页面缓存)<br/>
   - 4  [前端知识之vue学习](https://github.com/mowatermelon/studyNode/wiki/前端知识之vue学习)<br/>
   - 5  [前端知识之html5本地存储学习](https://github.com/mowatermelon/studyNode/wiki/html5本地存储学习)<br/>
+
 - #### 二 前端思考学习<br/>
     - 1  [前端思考之字体图标与图片](https://github.com/mowatermelon/studyNode/wiki/前端思考之字体图标与图片)<br/>
     - 2  [前端思考之字体图标与ps](https://github.com/mowatermelon/studyNode/wiki/前端思考之字体图标与ps)<br/>    
@@ -18,13 +19,15 @@ This is a recording for watermelon studying
   - 2  [框架学习之bootstrapinput不换行](https://github.com/mowatermelon/studyNode/wiki/框架学习之bootstrapinput不换行)<br/>
   - 3  [框架学习之bootstrap链接导航affix](https://github.com/mowatermelon/studyNode/wiki/框架学习之bootstrap链接导航affix)<br/>
   - 5  [框架学习之html2canvas学习](https://github.com/mowatermelon/studyNode/wiki/框架学习之html2canvas学习)<br/>
+  - 6  [框架学习之vue-cli学习](https://github.com/mowatermelon/studyNode/wiki/框架学习之vue-cli学习)<br/>
+
 - #### 四 样式知识学习<br/>
   - 1  [样式表小白之路](https://github.com/mowatermelon/studyNode/wiki/样式表小白之路)<br/>
   - 2  [样式之横竖屏判断](https://github.com/mowatermelon/studyNode/wiki/样式之横竖屏判断)<br/>
   - 3  [样式之页面整体设计](https://github.com/mowatermelon/studyNode/wiki/样式之页面整体设计)<br/>
   - 4  [样式表媒体查询](https://github.com/mowatermelon/studyNode/wiki/样式表媒体查询)<br/>
   - 5  [样式之css变量](https://github.com/mowatermelon/studyNode/wiki/样式之css变量)<br/>
-
+  - 6  [样式之csshacker](https://github.com/mowatermelon/studyNode/wiki/样式之csshacker)<br/>
 
 - #### 五 js知识学习<br/>
   - 1 [js学习之FX获取文件路径方法](https://github.com/mowatermelon/studyNode/wiki/js学习之FX获取文件路径方法)<br/>
@@ -34,7 +37,6 @@ This is a recording for watermelon studying
   - 5  [js学习之jq基础](https://github.com/mowatermelon/studyNode/wiki/js学习之jq基础)<br/>
   - 6  [js学习之禁用常用按键事件](https://github.com/mowatermelon/studyNode/wiki/js学习之禁用常用按键事件)<br/>
   - 7  [js学习之jq基础clone学习](https://github.com/mowatermelon/studyNode/wiki/js学习之jq基础clone学习)<br/>
-
 
 - #### 六 知识储备学习<br/>
   - 1  [阶段总结之201704](https://github.com/mowatermelon/studyNode/wiki/阶段总结之201704)<br/>

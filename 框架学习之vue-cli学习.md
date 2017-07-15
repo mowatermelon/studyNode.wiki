@@ -139,11 +139,12 @@ F:\documentbak\7_15\bak>^A
 
 - 九 开启node服务之后，如何停止
   ```bash
+  #osx下
   pkill node
   #或者
   killall node
 
-  #osx下
+
   sudo lsof -i:80   //列出80端口下的进程
   sudo kill -9 xxxx    // xxxx指的是进程的PID
   ```

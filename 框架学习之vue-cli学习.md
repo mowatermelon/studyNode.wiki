@@ -79,6 +79,38 @@
 - 五 正确语句配置项目相关数据，大部分都默认，记得最后我们是webapp所以最后两项可以选择写no
 ```cmd
 vue init webpack demo
+Your environment has been set up for using Node.js 6.9.4 (x64) and npm.
+
+D:\Users\Administrator>f:
+
+F:\>cd F:\documentbak\7_15\bak
+
+F:\documentbak\7_15\bak>vue init webpack demo
+
+'git' �����ڲ����ⲿ���Ҳ���ǿ����еĳ���
+�������ļ�
+? Project name demo
+? Project description a vue demo
+? Author wu eva
+? Vue build standalone
+? Install vue-router? Yes
+? Use ESLint to lint your code? Yes
+? Pick an ESLint preset Standard
+? Setup unit tests with Karma + Mocha? Yes
+? Setup e2e tests with Nightwatch? Yes
+
+   vue-cli · Generated "demo".
+
+   To get started:
+
+     cd demo
+     npm install
+     npm run dev
+
+   Documentation can be found at https://vuejs-templates.github.io/webpack
+
+
+F:\documentbak\7_15\bak>^A
 ```
 ![vue_init_success](vue_init_success.png)
 ---

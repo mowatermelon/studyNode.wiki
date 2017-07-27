@@ -12,7 +12,7 @@ This is a recording for watermelon studying
 
 - #### 二 前端思考学习<br/>
     - 1  [前端思考之字体图标与图片](https://github.com/mowatermelon/studyNode/wiki/前端思考之字体图标与图片)<br/>
-    - 2  [前端思考之字体图标与ps](https://github.com/mowatermelon/studyNode/wiki/前端思考之字体图标与ps)<br/>    
+    - 2  [前端思考之字体图标与ps](https://github.com/mowatermelon/studyNode/wiki/前端思考之字体图标与ps)<br/>
 
 - #### 三 框架知识学习<br/>
   - 1  [框架学习之bootstrap表格可编辑学习](https://github.com/mowatermelon/studyNode/wiki/框架学习之bootstrap表格可编辑学习)<br/>
@@ -29,7 +29,8 @@ This is a recording for watermelon studying
   - 5  [样式之css变量](https://github.com/mowatermelon/studyNode/wiki/样式之css变量)<br/>
   - 6  [样式之csshacker](https://github.com/mowatermelon/studyNode/wiki/样式之csshacker)<br/>
   - 7  [样式之ioshacker](https://github.com/mowatermelon/studyNode/wiki/样式之ioshacker)<br/>
-
+  - 8  [样式之OOCSS](https://github.com/mowatermelon/studyNode/wiki/样式之OOCSS)<br/>
+  -
 - #### 五 js知识学习<br/>
   - 1 [js学习之FX获取文件路径方法](https://github.com/mowatermelon/studyNode/wiki/js学习之FX获取文件路径方法)<br/>
   - 2  [js学习之浏览器状态判断](https://github.com/mowatermelon/studyNode/wiki/js学习之浏览器状态判断)<br/>

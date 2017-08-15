@@ -86,7 +86,7 @@ list.Add( “Add a Item” );
   demoList.Clear();
   /*2*/
   demoList.RemoveRange(0, demoList.Count);
-  
+
   //第一种遍历 ArrayList 对象的方法
   foreach(object o in al)
   {

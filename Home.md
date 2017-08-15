@@ -42,7 +42,7 @@ This is a recording for watermelon studying
   - 7  [js学习之jq基础clone学习](https://github.com/mowatermelon/studyNode/wiki/js学习之jq基础clone学习)<br/>
 
 - #### 六 后台相关学习<br/>
-  - 1  [c#学习之基础知识](https://github.com/mowatermelon/studyNode/wiki/.NET学习之基础知识)<br/>
+  - 1  [.NET学习之基础知识](https://github.com/mowatermelon/studyNode/wiki/.NET学习之基础知识)<br/>
 
 - #### 七 知识储备学习<br/>
   - 1  [阶段总结之201704](https://github.com/mowatermelon/studyNode/wiki/阶段总结之201704)<br/>

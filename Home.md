@@ -41,6 +41,10 @@ This is a recording for watermelon studying
   - 6  [js学习之禁用常用按键事件](https://github.com/mowatermelon/studyNode/wiki/js学习之禁用常用按键事件)<br/>
   - 7  [js学习之jq基础clone学习](https://github.com/mowatermelon/studyNode/wiki/js学习之jq基础clone学习)<br/>
 
-- #### 六 知识储备学习<br/>
+- #### 六 软件折腾<br/>
+  - 1  [软件折腾之vscode小白入门](https://github.com/mowatermelon/studyNode/wiki/软件折腾之vscode小白入门)<br/>
+
+
+- #### 七 知识储备学习<br/>
   - 1  [阶段总结之201704](https://github.com/mowatermelon/studyNode/wiki/阶段总结之201704)<br/>
   - 2  [前端知识之项目管理](https://github.com/mowatermelon/studyNode/wiki/前端知识之项目管理)<br/>

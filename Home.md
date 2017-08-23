@@ -43,6 +43,7 @@ This is a recording for watermelon studying
 
 - #### 六 软件折腾<br/>
   - 1  [软件折腾之vscode小白入门](https://github.com/mowatermelon/studyNode/wiki/软件折腾之vscode小白入门)<br/>
+  - 2  [软件折腾之chrome请求本地文件](https://github.com/mowatermelon/studyNode/wiki/软件折腾之chrome请求本地文件)<br/>
 
 - #### 七 后台相关学习<br/>
   - 1  [.NET学习之基础知识](https://github.com/mowatermelon/studyNode/wiki/.NET学习之基础知识)<br/>

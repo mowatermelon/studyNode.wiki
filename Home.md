@@ -47,6 +47,7 @@ This is a recording for watermelon studying
 
 - #### 七 后台相关学习<br/>
   - 1  [.NET学习之基础知识](https://github.com/mowatermelon/studyNode/wiki/.NET学习之基础知识)<br/>
+  - 2  [.NET学习之mvc知识](https://github.com/mowatermelon/studyNode/wiki/.NET学习之mvc知识)<br/>
 
 - #### 八 知识储备学习<br/>
   - 1  [阶段总结之201704](https://github.com/mowatermelon/studyNode/wiki/阶段总结之201704)<br/>

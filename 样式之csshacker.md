@@ -40,3 +40,55 @@ input:-webkit-autofill {
   -webkit-box-shadow: 0 0 0px 1000px white inset;
 }
 ```
+- 3 让文本自动换行
+> 做网页的时候，我们很经常碰到文本的显示，通常来说，文本太长就会很难看，可以用CSS控制文本自动换行。
+
+方法一：你定死盒子的宽度，即给盒子一个宽度值（是数值，不是百分比）  
+
+方法二：强制不换行
+```css
+div{
+    white-space：normal;
+    //默认不换行;
+    white-space:nowrap; 
+    //nowrap强制在同一行内显示所有文本，
+    //直到文本结束或者遭遇 <br/> 对象
+}
+```
+方法三：自动换行
+```css
+div{ 
+    word-wrap: break-word;
+    //normal 亚洲语言和非亚洲语言的文本规则，
+    //允许在字内换行
+    word-break: normal;
+ }
+```
+
+方法四：强制英文单词断行
+```css
+div{
+    word-break:break-all;
+    //word-break可以设置强行换行;
+}
+```
+方法五 另外，只要在CSS中定义了如下句子，可保网页不会再被撑开了，以表格为例。
+```css
+table{
+    table-layout: fixed;
+}
+td{
+    word-break: break-all; 
+    word-wrap:break-word;
+}
+```
+方法六 既防止表格/层撑破又防止单词断裂，以表格为例。
+```css
+table { 
+    table-layout: fixed;
+    word-wrap:break-word;
+}
+div { 
+    word-wrap:break-word;
+}
+```

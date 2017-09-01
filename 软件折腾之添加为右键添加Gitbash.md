@@ -8,22 +8,22 @@
 
   - ## 打开注册表
     利用win+r，输入指令`regedit`，打开运行器
-    ![利用cmd打开注册表](利用cmd打开注册表.png)
+    ![利用cmd打开注册表](./利用cmd打开注册表.png)
 
   - ## 选择对应注册表
 
-    ![打开注册表shell](打开注册表shell.png)
+    ![打开注册表shell](./打开注册表shell.png)
     选择`HKEY_CLASSES_ROOT\Directory\Background`，在下面新建项`Git`，当然这个名字你可以随便起，但是为了语义化，建议取与`Git`有关的名字
 
   - ## 在Git项下配置相关参数
 
-    ![在Git项下配置相关参数](在Git项下配置相关参数.png)
+    ![在Git项下配置相关参数](./在Git项下配置相关参数.png)
     首先配置`Git`项的默认参数，数据值是显示在右键选项上的`text`内容，为了语义化更清楚，我这边直接配置的`git bash here`。
     其次配置数据值是显示在右键选项上的`icon`内容,这里需要配置本机`GitBash`的安装地址，我本机的安装地址是`D:\Program Files\Git\git-bash.exe`。
 
   - ## 配置Git项下command项
-    ![配置Git项下command项](配置Git项下command项.png)
+    ![配置Git项下command项](./配置Git项下command项.png)
     在`Git`项下新建`command`，配置`command`默认参数,这里也是配置本机`GitBash`的安装地址。
 
 - # 测试是否安装成功
-![GitBash显示在右键功能栏](GitBash显示在右键功能栏.png)
+![GitBash显示在右键功能栏](./GitBash显示在右键功能栏.png)

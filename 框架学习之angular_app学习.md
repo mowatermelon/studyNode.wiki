@@ -39,11 +39,11 @@
     `gulp` 和 `grunt` 非常类似，但相比于 `grunt` 的频繁 `IO` 操作，`gulp` 的流操作，能更快地更便捷地完成构建工作。
 
     ```javascript
-    gulp.src() 读取文件和文件夹
-    gulp.dest() 生成文件和文件夹
-    gulp.watch() 监控文件和文件夹
-    gulp.task() 定制任务
-    gulp.pipe() 用流的方式处理文件
+    gulp.src() //读取文件和文件夹
+    gulp.dest() //生成文件和文件夹
+    gulp.watch() //监控文件和文件夹
+    gulp.task() //定制任务
+    gulp.pipe() //用流的方式处理文件
     //举个栗子
     gulp.task('happyLife',function(){
         gulp.src('happyPepople/life/**/*')
@@ -281,7 +281,7 @@ angular#1.6.6 bower_components\angular
 
 ```bash
   npm  install --save-dev gulp gulp-clean gulp-concat gulp-connect gulp-cssmin gulp-imagemin gulp-less gulp-load-plugins gulp-uglify open
-//每个模块之间通过空格隔开，可以进行批量安装
+ # 每个模块之间通过空格隔开，可以进行批量安装
 ```
 
 - ### 最后放上安装好的配置，可以直接把我这边配置好的`package.json`的`devDependencies`内容直接拿过去用，然后直接执行`npm install`就好，或者你使用的是淘宝镜像，执行`cnpm install`就好。

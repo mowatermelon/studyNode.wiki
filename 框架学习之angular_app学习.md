@@ -415,7 +415,7 @@ angular#1.6.6 bower_components\angular
     gulp.task('serve',['build'],function(){
         $.connect.server({
             root:[app.devPath],//默认的环境是开发环境，可以成修改成生产环境 app.proPath
-            livereload:true,//是否实时监听，这个关系到是否可以所见即所得
+            livereload:true,//是否实时监听，这个需要结合谷歌插件
             port:1234//端口号，只要配置未被占用的端口号就行
         });
         open('http://localhost:1234');//自动打开绑定的端口界面

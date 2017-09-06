@@ -120,11 +120,11 @@
 		对于`node`不一定要下载最新的版本，可以下载之前的稳定版本，然后通过`node`命令指示符全局安装相关环境。
 
 ```bash
-//已经翻墙
+# 已经翻墙
 npm install -g bower
 npm install -g gulp
 
-//未翻墙
+# 未翻墙
 npm install cnpm -g --registry=https://registry.npm.taobao.org
 cnpm i -g bower
 cnpm i -g gulp
@@ -160,18 +160,18 @@ git init
 
 ```bash
 bower init
-? name angular_app //项目名称
-? description this is a test angular webapp //项目描述
-? main file //项目主目录
-? keywords angular gulp less bower //项目关键词
-? authors mowatermelon //作者名称
-? license MIT //项目版权
-? homepage //项目主页
-? set currently installed components as dependencies? Yes //现在是否已经按照一些组件，请根据实际情况输入 yes or no
-? add commonly ignored files to ignore list? Yes//是否忽略一些默认需要忽略检测的文件 yes or no
+? name angular_app # 项目名称
+? description this is a test angular webapp # 项目描述
+? main file # 项目主目录
+? keywords angular gulp less bower # 项目关键词
+? authors mowatermelon # 作者名称
+? license MIT # 项目版权
+? homepage # 项目主页
+? set currently installed components as dependencies? Yes # 现在是否已经按照一些组件，请根据实际情况输入 yes or no
+? add commonly ignored files to ignore list? Yes# 是否忽略一些默认需要忽略检测的文件 yes or no
 ? would you like to mark this package as private which prevents it from being ac
 ? would you like to mark this package as private which prevents it from being ac
-cidentally published to the registry? Yes//是否把这个包标记为私有，防止它成为ac  yes or no
+cidentally published to the registry? Yes# 是否把这个包标记为私有，防止它成为ac  yes or no
 
 {
   name: 'angular_app',
@@ -226,9 +226,9 @@ PS X:\XX\demo>null>.bowerrc
 
 ```bash
   bower install --save angular
-  //默认安装不是不会更新到包管理中的，需要添加--save 才会自动保存到bower管理中。
-  //针对移动端不存在兼容性，如果是pc项目，需要考虑ie兼容，需要安装低版本
-  //bower install --save angular#1.2
+  # 默认安装不是不会更新到包管理中的，需要添加--save 才会自动保存到bower管理中。
+  # 针对移动端不存在兼容性，如果是pc项目，需要考虑ie兼容，需要安装低版本
+  # bower install --save angular#1.2
   bower not-cached    https://github.com/angular/bower-angular.git#*
   bower resolve       https://github.com/angular/bower-angular.git#*
   bower download      https://github.com/angular/bower-angular/archive/v1.6.6.tar.
@@ -238,7 +238,7 @@ gz
   bower install       angular#1.6.6
 
 angular#1.6.6 bower_components\angular
-//添加到配置文件
+# 添加到配置文件
 ```
 
 - ### 然后在vscode终端中开始安装其他包
@@ -246,19 +246,17 @@ angular#1.6.6 bower_components\angular
 ```bash
   bower install --save requirejs
   bower install --save ui-router#0.4.2
-/*
-  如果你想按照课程学下去，
-  请注意一定要安装这个指定ng路由版本(ui-router)，
-  或者你可以去研究一下最新版怎么玩，你就不用管版本了
-  这边不指定版本，直接安装最新版本的话，
-  反正我这边是在安装最新的是`1.0.6`，
-  安装下来之后，完全找不到`angular-ui-router.js`这个文件，
-  然后我安装网上的安装
-  "angular-ui-router": "0.2.8-bowratic-tedium"，
-  结果控制台一直报各种"transition"的错，
-  程序都还没有做什么，就这么多错，真的气到原地爆炸.gif
-*/
-  bower install --save mdui/*这个样式库不一定要安装，只是个人喜好*/
+# 如果你想按照课程学下去，
+# 请注意一定要安装这个指定ng路由版本(ui-router)，
+# 或者你可以去研究一下最新版怎么玩，你就不用管版本了
+# 这边不指定版本，直接安装最新版本的话，
+# 反正我这边是在安装最新的是`1.0.6`，
+# 安装下来之后，完全找不到`angular-ui-router.js`这个文件，
+# 然后我安装网上的安装
+# "angular-ui-router": "0.2.8-bowratic-tedium"，
+# 结果控制台一直报各种"transition"的错，
+# 程序都还没有做什么，就这么多错，真的气到原地爆炸.gif
+  bower install --save mdui # 这个样式库不一定要安装，只是个人喜好
 ```
 
 - ### 如果发现包安装错误或者安装多余可以进行包的卸载
@@ -268,14 +266,14 @@ angular#1.6.6 bower_components\angular
   bower uninstall requirejs//仅卸载相关包不会修改bower.json
 ```
 
-- ### 或者你想偷懒不想通过指令去安装，可以直接把我这边配置好的`bower.json`的`dependencies`内容直接拿过去用，然后直接执行`bower install`就好。
+- ### 或者你想偷懒不想通过指令去安装，可以直接把我这边配置好的`bower.json`的`dependencies`内容直接拿过去用，然后直接执行`bower install`就好，其中`mdui`这个是我个人喜欢的一个样式框架，非必须安装。
 
 ```json
   "dependencies": {
     "angular": "^1.5.5",
     "angular-resource": "^1.5.6",
     "angular-ui-router": "^0.4.2",
-    "mdui": "^0.3.0"//这个是我个人喜欢的一个样式框架，非必须安装
+    "mdui": "^0.3.0"
   }
 ```
 
@@ -290,18 +288,32 @@ angular#1.6.6 bower_components\angular
 
 ```json
   "devDependencies": {
-    "gulp": "^3.9.1",//必要的运行包，毕竟还要靠gulp干大事
-    "gulp-load-plugins": "^1.5.0",//协助gulp找到其他gulp子包一起玩的类似脚手架之类的感觉
-    "gulp-clean": "^0.3.2",//在gulp-load-plugins的召唤下，可以清理相关文件夹
-    "gulp-concat": "^2.6.1",//在gulp-load-plugins的召唤下，可以整合文件夹下的所有js文件合并成一个文件
-    "gulp-connect": "^5.0.0",//在gulp-load-plugins的召唤下，可以重新刷新当前页面保证在编辑器中做修改，浏览器自动刷新展示
-    "gulp-cssmin": "^0.2.0",//在gulp-load-plugins的召唤下，可以压缩生成的css文件，在生产环境下的css文件需要进行压缩
-    "gulp-imagemin": "^3.3.0",//在gulp-load-plugins的召唤下，可以压缩生成的image文件，在生产环境下的image文件需要进行压缩
-    "gulp-less": "^3.3.2",//在gulp-load-plugins的召唤下，可以编译less文件生成正常的css文件
-    "gulp-uglify": "^3.0.0",//在gulp-load-plugins的召唤下，可以压缩生成的js文件，在生产环境下的js文件需要进行压缩
-    "open": "0.0.5"//可以打开配置好的对应端口网页
+    "gulp": "^3.9.1",
+    "gulp-load-plugins": "^1.5.0",
+    "gulp-clean": "^0.3.2",
+    "gulp-concat": "^2.6.1",
+    "gulp-connect": "^5.0.0",
+    "gulp-cssmin": "^0.2.0",
+    "gulp-imagemin": "^3.3.0",
+    "gulp-less": "^3.3.2",
+    "gulp-uglify": "^3.0.0",
+    "open": "0.0.5"
   }
 ```
+
+依赖包名 |功能|
+|:----|:----|
+|gulp|必要的运行包，毕竟还要靠gulp干大事|
+|gulp-load-plugins|协助gulp找到其他gulp子包一起玩的类似脚手架之类的感觉|
+|gulp-clean|在gulp-load-plugins的召唤下，可以清理相关文件夹|
+|gulp-concat|在gulp-load-plugins的召唤下，可以整合文件夹下的所有js文件合并成一个文件|
+|gulp-connect|在gulp-load-plugins的召唤下，可以重新刷新当前页面保证在编辑器中做修改，浏览器自动刷新展示|
+|gulp-cssmin|在gulp-load-plugins的召唤下，可以压缩生成的css文件，在生产环境下的css文件需要进行压缩|
+|gulp-imagemin|在gulp-load-plugins的召唤下，可以压缩生成的image文件，在生产环境下的image文件需要进行压缩|
+|gulp-less|在gulp-load-plugins的召唤下，可以编译less文件生成正常的css文件|
+|gulp-uglify|在gulp-load-plugins的召唤下，可以压缩生成的js文件，在生产环境下的js文件需要进行压缩|
+|open|可以打开配置好的对应端口网页|
+
 
 - ## 3.5 编写相关gulp命令
 

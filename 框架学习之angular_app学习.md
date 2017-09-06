@@ -262,8 +262,8 @@ angular#1.6.6 bower_components\angular
 - ### 如果发现包安装错误或者安装多余可以进行包的卸载
 
 ```bash
-  bower uninstall --save requirejs//卸载相关包并且修改bower.json，推荐这种卸载
-  bower uninstall requirejs//仅卸载相关包不会修改bower.json
+  bower uninstall --save requirejs #卸载相关包并且修改bower.json，推荐这种卸载
+  bower uninstall requirejs #仅卸载相关包不会修改bower.json
 ```
 
 - ### 或者你想偷懒不想通过指令去安装，可以直接把我这边配置好的`bower.json`的`dependencies`内容直接拿过去用，然后直接执行`bower install`就好，其中`mdui`这个是我个人喜欢的一个样式框架，非必须安装。

@@ -27,7 +27,7 @@ https://npm.runkit.com/xx
 
 ```
 
-## 基础
+## 基础使用
 
 ```javascript
 

@@ -26,15 +26,23 @@ https://npm.runkit.com/xx
 ## 基础安装
 
 ```sh
-
+npm install xx --save   # npm
+yarn add xx             # Yarn
+Install-Package xx   # NuGet
+spm install xx --save   # spm
+meteor add xxjs:xx  # meteor
 ```
 
 ## 基础使用
 
 ```javascript
+(function (log) {
+    const X = require('xx');
 
+    log(X);// balabala
+})(console.log)
 ```
 
 ## 相关网站
 
-- https://xxcn.io
+- https://xx.cn

@@ -15,6 +15,8 @@ https://github.com/xx
 
 https://www.npmjs.com/search?q=xx
 
+https://www.npmjs.com/package/xx
+
 > 在线运行地址
 
 https://npm.runkit.com/xx
